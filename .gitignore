@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Local datasets (if not tracked)
+data/raw/
+data/processed/
+
+# Editor / OS
+.DS_Store
