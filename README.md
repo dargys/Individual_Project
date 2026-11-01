@@ -91,20 +91,3 @@ Projektet kommer att använda Python för databehandling, analys och maskininlä
 
 En interaktiv applikation planeras för att visualisera resultat genom bland annat kommunkartor och historiska diagram.
 
-**Val av maskininlärningsmodell är ännu inte fastställt.** Olika metoder för avvikelsedetektering ska undersökas efter att datamaterialets struktur, kvalitet och omfattning har analyserats.
-
-Det ursprungliga projektförslaget innehåller en autoencoder, men det slutliga metodvalet behöver bedömas utifrån datan och kursens krav.
-
----
-
-# Projektstatus
-
-**CRISP-DM fas 1 – Verksamhetsförståelse**
-
-- [x] Identifiera målgrupp
-- [x] Definiera verksamhetsmål
-- [ ] Fastställa framgångskriterier
-- [ ] Genomföra nulägesanalys och identifiera projektets förutsättningar
-- [ ] Definiera databrytningsmål och projektplan
-
-**Nästa steg:** Fastställa framgångskriterierna och genomföra en nulägesanalys innan projektet går vidare till fas 2 – Dataförståelse.
