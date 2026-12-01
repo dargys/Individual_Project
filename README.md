@@ -7,8 +7,9 @@ A Streamlit demonstration for a customer-support manager with a limited contact 
 Use Python 3.12 or later. Open a terminal in this project folder. On Windows with PowerShell, create an environment if needed and install the app dependencies.
 
 ```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-app.txt
+py -3.12 -m venv .venv (creates the enviroment)
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt (install the dependencies for running the project)
+.\.venv\Scripts\python.exe -m pip install -r requirements-app.txt (install the dependencies for the app)
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
